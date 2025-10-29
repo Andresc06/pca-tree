@@ -1,0 +1,11 @@
+* #ignore everything
+
+!*.py
+!README.md
+!.gitignore
+
+# Ignore virtual environments
+**/.venv* 
+
+# Ignore all csv files
+*.csv
